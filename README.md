@@ -1,0 +1,1 @@
+# Script-de-Agregacion-deTransacciones-de-JSONL-a-Parquet-con-Python
